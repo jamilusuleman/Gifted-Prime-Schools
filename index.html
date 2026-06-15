@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gifted Prime School – Lambata, Niger State | Nursery, Primary & Secondary</title>
+<meta name="description" content="Gifted Prime School in Lambata, Gurara LGA, Niger State. A premier nursery, primary and secondary school offering quality education, strong values and proven results.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --navy:#0B2545; --navy-mid:#1A3D6E; --gold:#D4A017; --gold-light:#F5C842;
+  --cream:#FAFAF7; --white:#FFFFFF; --text:#1A1A2E; --muted:#5A6070;
+  --border:#E2E4E8; --green:#1A6B3A; --green-light:#E8F5EC; --wa:#25D366;
+}
+html { scroll-behavior: smooth; }
+body { font-family:'Inter',sans-serif; color:var(--text); background:var(--cream); line-height:1.6; }
+
+/* ── NAV ── */
+nav { position:sticky; top:0; z-index:200; background:var(--navy); display:flex; align-items:center; justify-content:space-between; padding:0 5%; height:68px; border-bottom:3px solid var(--gold); }
+.nav-brand { display:flex; align-items:center; gap:12px; text-decoration:none; }
+.nav-logo { width:42px; height:42px; background:var(--gold); border-radius:50%; display:flex; align-items:center; justify-content:center; font-family:'Playfair Display',serif; font-weight:900; font-size:16px; color:var(--navy); flex-shrink:0; }
+.nav-name { font-family:'Playfair Display',serif; font-size:15px; font-weight:700; color:var(--white); line-height:1.2; }
+.nav-name span { display:block; font-family:'Inter',sans-serif; font-size:10px; font-weight:400; color:var(--gold-light); letter-spacing:.08em; text-transform:uppercase; }
+.nav-links { display:flex; gap:4px; list-style:none; }
+.nav-links a { color:rgba(255,255,255,.82); text-decoration:none; font-size:13.5px; font-weight:500; padding:6px 14px; border-radius:6px; transition:background .18s,color .18s; }
+.nav-links a:hover { background:rgba(255,255,255,.1); color:var(--gold-light); }
+.nav-cta { background:var(--gold)!important; color:var(--navy)!important; font-weight:600!important; padding:8px 18px!important; }
+.nav-cta:hover { background:var(--gold-light)!important; }
+.hamburger { display:none; flex-direction:column; gap:5px; cursor:pointer; background:none; border:none; padding:6px; z-index:300; }
+.hamburger span { display:block; width:24px; height:2px; background:var(--white); border-radius:2px; transition:transform .25s,opacity .2s; }
+.hamburger.open span:nth-child(1) { transform:translateY(7px) rotate(45deg); }
+.hamburger.open span:nth-child(2) { opacity:0; }
+.hamburger.open span:nth-child(3) { transform:translateY(-7px) rotate(-45deg); }
+.mobile-menu { display:none; position:fixed; top:71px; left:0; right:0; bottom:0; background:var(--navy); z-index:150; flex-direction:column; padding:32px 5%; gap:8px; overflow-y:auto; }
+.mobile-menu.open { display:flex; }
+.mobile-menu a { color:rgba(255,255,255,.85); text-decoration:none; font-size:18px; font-weight:500; padding:14px 0; border-bottom:1px solid rgba(255,255,255,.08); transition:color .15s; }
+.mobile-menu a:hover { color:var(--gold); }
+.mobile-menu .mob-cta { margin-top:16px; background:var(--gold); color:var(--navy)!important; font-weight:700!important; padding:14px 24px!important; border-radius:8px; text-align:center; border-bottom:none!important; }
+
+/* ── NOTICE BAR ── */
+.notice-bar { background:var(--gold); padding:11px 5%; display:flex; align-items:center; justify-content:center; gap:10px; font-size:13.5px; font-weight:600; color:var(--navy); text-align:center; flex-wrap:wrap; }
+.notice-bar a { color:var(--navy); text-decoration:underline; text-underline-offset:3px; white-space:nowrap; }
+
+/* ── BUTTONS ── */
+.btn-primary { background:var(--gold); color:var(--navy); font-weight:700; font-size:14px; padding:13px 28px; border-radius:8px; text-decoration:none; border:none; cursor:pointer; transition:background .18s,transform .14s; display:inline-block; }
+.btn-primary:hover { background:var(--gold-light); transform:translateY(-1px); }
+.btn-outline { background:transparent; color:var(--white); font-weight:600; font-size:14px; padding:13px 28px; border-radius:8px; text-decoration:none; border:1.5px solid rgba(255,255,255,.35); cursor:pointer; transition:border-color .18s,background .18s; display:inline-block; }
+.btn-outline:hover { border-color:rgba(255,255,255,.7); background:rgba(255,255,255,.07); }
+
+/* ── HERO ── */
+.hero { background:var(--navy); color:var(--white); padding:88px 5% 80px; }
+.hero-inner { max-width:1100px; margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:center; }
+.hero-eyebrow { display:inline-flex; align-items:center; gap:8px; background:rgba(212,160,23,.15); border:1px solid rgba(212,160,23,.35); border-radius:100px; padding:5px 14px; font-size:12px; font-weight:600; color:var(--gold-light); letter-spacing:.06em; text-transform:uppercase; margin-bottom:22px; }
+.hero h1 { font-family:'Playfair Display',serif; font-size:clamp(30px,4vw,56px); font-weight:900; line-height:1.12; margin-bottom:18px; color:var(--white); }
+.hero h1 em { font-style:normal; color:var(--gold); }
+.hero-sub { font-size:15px; color:rgba(255,255,255,.72); line-height:1.7; margin-bottom:34px; max-width:460px; }
+.hero-btns { display:flex; gap:14px; flex-wrap:wrap; }
+.stat-cards { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:12px; }
+.stat-card { background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.12); border-radius:14px; padding:20px; text-align:center; }
+.stat-card .num { font-family:'Playfair Display',serif; font-size:32px; font-weight:900; color:var(--gold); line-height:1; margin-bottom:5px; }
+.stat-card .label { font-size:11px; color:rgba(255,255,255,.55); text-transform:uppercase; letter-spacing:.07em; }
+.hero-badge { background:var(--green); border-radius:14px; padding:16px 18px; display:flex; align-items:center; gap:14px; }
+.hero-badge .icon { width:42px; height:42px; background:rgba(255,255,255,.15); border-radius:10px; display:flex; align-items:center; justify-content:center; font-size:20px; flex-shrink:0; }
+.hero-badge .badge-text p { font-size:12px; color:rgba(255,255,255,.65); margin-bottom:2px; }
+.hero-badge .badge-text strong { font-size:14px; color:var(--white); font-weight:600; }
+
+/* ── TRUST BAR ── */
+.trust-bar { background:var(--white); border-bottom:1px solid var(--border); padding:18px 5%; }
+.trust-bar-inner { max-width:1100px; margin:0 auto; display:flex; align-items:center; justify-content:space-around; gap:20px; flex-wrap:wrap; }
+.trust-item { display:flex; align-items:center; gap:10px; font-size:13px; font-weight:500; color:var(--muted); }
+.trust-item .ti { font-size:22px; color:var(--gold); }
+
+/* ── SECTIONS ── */
+.section { padding:88px 5%; }
+.section-inner { max-width:1100px; margin:0 auto; }
+.section-label { font-size:11px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--gold); margin-bottom:10px; }
+.section-title { font-family:'Playfair Display',serif; font-size:clamp(26px,3vw,42px); font-weight:700; color:var(--navy); line-height:1.2; margin-bottom:14px; }
+.section-sub { font-size:15px; color:var(--muted); max-width:560px; line-height:1.7; }
+
+/* ── DIVISIONS ── */
+.divisions-bg { background:var(--white); }
+.divisions-header { display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:44px; gap:20px; flex-wrap:wrap; }
+.divisions-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+.division-card { border-radius:18px; overflow:hidden; border:1px solid var(--border); background:var(--white); transition:transform .2s,box-shadow .2s; }
+.division-card:hover { transform:translateY(-4px); box-shadow:0 16px 40px rgba(11,37,69,.12); }
+.division-banner { height:148px; display:flex; align-items:flex-end; padding:18px; }
+.div-nursery .division-banner { background:linear-gradient(160deg,#E8F5EC 0%,#1A6B3A 100%); }
+.div-primary .division-banner { background:linear-gradient(160deg,#E6EEF8 0%,#0B2545 100%); }
+.div-secondary .division-banner { background:linear-gradient(160deg,#FDF3DC 0%,#8A5C00 100%); }
+.div-icon { width:50px; height:50px; border-radius:12px; background:rgba(255,255,255,.25); display:flex; align-items:center; justify-content:center; font-size:24px; }
+.division-body { padding:22px; }
+.division-body h3 { font-family:'Playfair Display',serif; font-size:20px; font-weight:700; color:var(--navy); margin-bottom:6px; }
+.age-tag { display:inline-block; background:var(--green-light); color:var(--green); font-size:11px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; padding:3px 10px; border-radius:100px; margin-bottom:12px; }
+.division-body p { font-size:13.5px; color:var(--muted); line-height:1.65; margin-bottom:16px; }
+.div-features { list-style:none; display:flex; flex-direction:column; gap:7px; }
+.div-features li { font-size:13px; color:var(--text); display:flex; align-items:center; gap:8px; }
+.div-features li::before { content:''; width:6px; height:6px; border-radius:50%; background:var(--gold); flex-shrink:0; }
+
+/* ── WHY ── */
+.why-grid { display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:center; margin-top:52px; }
+.why-list { display:flex; flex-direction:column; gap:26px; }
+.why-item { display:flex; gap:16px; align-items:flex-start; }
+.why-icon { width:46px; height:46px; border-radius:12px; background:var(--navy); color:var(--gold); display:flex; align-items:center; justify-content:center; font-size:20px; flex-shrink:0; }
+.why-item h4 { font-family:'Playfair Display',serif; font-size:17px; font-weight:700; color:var(--navy); margin-bottom:4px; }
+.why-item p { font-size:13.5px; color:var(--muted); line-height:1.65; }
+.why-visual { background:var(--navy); border-radius:20px; padding:32px; color:var(--white); }
+.why-visual h3 { font-family:'Playfair Display',serif; font-size:20px; font-weight:700; margin-bottom:26px; color:var(--white); }
+.why-visual h3 span { color:var(--gold); }
+.progress-item { margin-bottom:20px; }
+.prog-label { display:flex; justify-content:space-between; margin-bottom:6px; font-size:13px; }
+.prog-label span:first-child { color:rgba(255,255,255,.72); }
+.prog-label span:last-child { color:var(--gold); font-weight:600; }
+.progress-bar { height:7px; background:rgba(255,255,255,.1); border-radius:100px; overflow:hidden; }
+.progress-fill { height:100%; background:var(--gold); border-radius:100px; }
+
+/* ── GALLERY ── */
+.gallery-bg { background:var(--navy); }
+.gallery-bg .section-label { color:var(--gold); }
+.gallery-bg .section-title { color:var(--white); }
+.gallery-bg .section-sub { color:rgba(255,255,255,.65); }
+.gallery-header { display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:36px; flex-wrap:wrap; gap:16px; }
+.gallery-filters { display:flex; gap:8px; flex-wrap:wrap; }
+.gf-btn { background:rgba(255,255,255,.1); color:rgba(255,255,255,.75); border:1px solid rgba(255,255,255,.18); border-radius:100px; padding:6px 16px; font-size:13px; font-weight:500; cursor:pointer; transition:background .18s,color .18s; font-family:'Inter',sans-serif; }
+.gf-btn.active, .gf-btn:hover { background:var(--gold); color:var(--navy); border-color:var(--gold); }
+.gallery-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+.gallery-item { border-radius:12px; overflow:hidden; aspect-ratio:1; position:relative; cursor:pointer; }
+.gallery-item.tall { grid-row:span 2; aspect-ratio:unset; }
+.gallery-item.wide { grid-column:span 2; aspect-ratio:unset; min-height:200px; }
+.gallery-placeholder {
+  width:100%; height:100%; display:flex; flex-direction:column;
+  align-items:center; justify-content:center; gap:10px;
+  border:2px dashed rgba(255,255,255,.25); border-radius:12px;
+  transition:border-color .2s, background .2s;
+}
+.gallery-item:hover .gallery-placeholder { border-color:var(--gold); background:rgba(212,160,23,.08); }
+.gallery-placeholder .ph-icon { font-size:32px; opacity:.55; }
+.gallery-placeholder .ph-label { font-size:12px; color:rgba(255,255,255,.5); font-weight:500; text-align:center; padding:0 12px; line-height:1.4; }
+.gallery-placeholder .ph-replace { font-size:10px; color:rgba(212,160,23,.7); font-weight:600; letter-spacing:.06em; text-transform:uppercase; margin-top:4px; }
+/* Replace placeholder with real img: <img src="your-photo.jpg" style="width:100%;height:100%;object-fit:cover;"> */
+
+.gallery-cta { text-align:center; margin-top:32px; }
+.gallery-cta p { color:rgba(255,255,255,.55); font-size:13px; margin-bottom:14px; }
+
+/* ── TESTIMONIALS ── */
+.testimonials-bg { background:var(--white); }
+.testimonials-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:48px; }
+.testimonial-card { background:var(--cream); border-radius:16px; border:1px solid var(--border); padding:28px 24px; position:relative; }
+.testimonial-card::before { content:'\201C'; font-family:'Playfair Display',serif; font-size:72px; color:var(--gold); line-height:1; position:absolute; top:10px; left:22px; opacity:.35; }
+.test-text { font-size:14px; color:var(--text); line-height:1.7; margin-bottom:20px; padding-top:36px; font-style:italic; }
+.test-author { display:flex; align-items:center; gap:12px; }
+.test-avatar { width:42px; height:42px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:15px; flex-shrink:0; }
+.av-blue { background:#E6EEF8; color:#0B2545; }
+.av-green { background:var(--green-light); color:var(--green); }
+.av-gold { background:#FDF3DC; color:#8A5C00; }
+.test-author-info strong { display:block; font-size:14px; font-weight:600; color:var(--navy); }
+.test-author-info span { font-size:12px; color:var(--muted); }
+.test-stars { color:var(--gold); font-size:13px; margin-bottom:4px; }
+
+/* ── FEES TEASER ── */
+.fees-bg { background:var(--cream); }
+.fees-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:48px; }
+.fee-card { background:var(--white); border-radius:18px; border:1px solid var(--border); padding:32px 26px; text-align:center; transition:transform .2s,box-shadow .2s; position:relative; }
+.fee-card:hover { transform:translateY(-4px); box-shadow:0 14px 36px rgba(11,37,69,.1); }
+.fee-card.featured { border:2px solid var(--gold); }
+.fee-badge { position:absolute; top:-12px; left:50%; transform:translateX(-50%); background:var(--gold); color:var(--navy); font-size:11px; font-weight:700; padding:4px 14px; border-radius:100px; white-space:nowrap; letter-spacing:.05em; }
+.fee-icon { font-size:36px; margin-bottom:14px; }
+.fee-card h3 { font-family:'Playfair Display',serif; font-size:20px; font-weight:700; color:var(--navy); margin-bottom:6px; }
+.fee-card .age { font-size:12px; color:var(--muted); margin-bottom:20px; }
+.fee-price { font-family:'Playfair Display',serif; font-size:34px; font-weight:900; color:var(--navy); line-height:1; margin-bottom:4px; }
+.fee-price sup { font-size:18px; vertical-align:super; }
+.fee-price .per { font-size:13px; font-weight:400; color:var(--muted); }
+.fee-divider { border:none; border-top:1px solid var(--border); margin:20px 0; }
+.fee-features { list-style:none; text-align:left; display:flex; flex-direction:column; gap:9px; margin-bottom:24px; }
+.fee-features li { font-size:13px; color:var(--text); display:flex; align-items:flex-start; gap:8px; }
+.fee-features li span { color:var(--green); font-size:15px; flex-shrink:0; margin-top:1px; }
+.fee-note { font-size:11.5px; color:var(--muted); text-align:center; margin-top:32px; line-height:1.6; }
+
+/* ── FAQ ── */
+.faq-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:48px; }
+.faq-item { background:var(--white); border-radius:12px; border:1px solid var(--border); overflow:hidden; }
+.faq-q { width:100%; text-align:left; background:none; border:none; padding:18px 20px; font-size:14px; font-weight:600; color:var(--navy); cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:12px; font-family:'Inter',sans-serif; line-height:1.4; }
+.faq-q .arr { font-size:18px; color:var(--gold); transition:transform .25s; flex-shrink:0; }
+.faq-q.open .arr { transform:rotate(180deg); }
+.faq-a { display:none; padding:0 20px 18px; font-size:13.5px; color:var(--muted); line-height:1.7; }
+.faq-a.open { display:block; }
+
+/* ── NEWS ── */
+.news-bg { background:var(--white); }
+.news-header { display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:14px; }
+.news-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:44px; }
+.news-card { background:var(--cream); border-radius:14px; overflow:hidden; border:1px solid var(--border); transition:transform .2s; }
+.news-card:hover { transform:translateY(-3px); }
+.news-img { height:130px; display:flex; align-items:center; justify-content:center; font-size:40px; }
+.news-card:nth-child(1) .news-img { background:#E8F5EC; }
+.news-card:nth-child(2) .news-img { background:#E6EEF8; }
+.news-card:nth-child(3) .news-img { background:#FDF3DC; }
+.news-body { padding:18px; }
+.news-cat { font-size:10px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--gold); margin-bottom:7px; }
+.news-body h4 { font-family:'Playfair Display',serif; font-size:15px; font-weight:700; color:var(--navy); margin-bottom:7px; line-height:1.35; }
+.news-body p { font-size:13px; color:var(--muted); line-height:1.6; margin-bottom:12px; }
+.news-date { font-size:11.5px; color:var(--muted); border-top:1px solid var(--border); padding-top:10px; }
+
+/* ── ADMISSION ── */
+.admission-bg { background:var(--navy); color:var(--white); }
+.admission-inner { max-width:1100px; margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:72px; align-items:start; }
+.admission-inner .section-label { color:var(--gold); }
+.admission-inner .section-title { color:var(--white); }
+.admission-inner .section-sub { color:rgba(255,255,255,.65); }
+.steps-list { display:flex; flex-direction:column; gap:0; margin-top:34px; }
+.step { display:flex; gap:16px; position:relative; }
+.step:not(:last-child)::after { content:''; position:absolute; left:19px; top:42px; width:2px; height:calc(100% - 8px); background:rgba(212,160,23,.3); }
+.step-num { width:40px; height:40px; border-radius:50%; background:var(--gold); color:var(--navy); font-weight:800; font-size:15px; display:flex; align-items:center; justify-content:center; flex-shrink:0; position:relative; z-index:1; }
+.step-body { padding-bottom:28px; }
+.step-body h4 { font-weight:600; font-size:15px; color:var(--white); margin-bottom:4px; }
+.step-body p { font-size:13px; color:rgba(255,255,255,.6); line-height:1.6; }
+.enquiry-form { background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.12); border-radius:20px; padding:32px 28px; }
+.enquiry-form h3 { font-family:'Playfair Display',serif; font-size:20px; font-weight:700; color:var(--white); margin-bottom:22px; }
+.form-group { margin-bottom:16px; }
+.form-group label { display:block; font-size:11px; font-weight:600; letter-spacing:.05em; text-transform:uppercase; color:rgba(255,255,255,.6); margin-bottom:6px; }
+.form-group input,.form-group select,.form-group textarea { width:100%; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.18); border-radius:8px; padding:11px 13px; color:var(--white); font-size:14px; font-family:'Inter',sans-serif; transition:border-color .18s; outline:none; }
+.form-group input::placeholder,.form-group textarea::placeholder { color:rgba(255,255,255,.3); }
+.form-group select option { color:var(--navy); background:var(--white); }
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus { border-color:var(--gold); }
+.form-group textarea { resize:vertical; min-height:80px; }
+.form-submit { width:100%; background:var(--gold); color:var(--navy); font-weight:700; font-size:15px; padding:13px; border:none; border-radius:8px; cursor:pointer; font-family:'Inter',sans-serif; transition:background .18s; margin-top:4px; }
+.form-submit:hover { background:var(--gold-light); }
+
+/* ── CONTACT ── */
+.contact-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:48px; }
+.contact-card { background:var(--white); border-radius:16px; border:1px solid var(--border); padding:26px 22px; text-align:center; }
+.contact-icon { width:50px; height:50px; background:var(--navy); border-radius:13px; margin:0 auto 14px; display:flex; align-items:center; justify-content:center; font-size:22px; }
+.contact-card h4 { font-family:'Playfair Display',serif; font-size:17px; font-weight:700; color:var(--navy); margin-bottom:8px; }
+.contact-card p { font-size:13.5px; color:var(--muted); line-height:1.6; }
+.contact-card a { color:var(--navy); font-weight:600; text-decoration:none; display:block; margin-top:4px; font-size:14px; }
+
+/* ── CTA BANNER ── */
+.cta-banner { background:var(--gold); padding:64px 5%; text-align:center; }
+.cta-banner h2 { font-family:'Playfair Display',serif; font-size:clamp(24px,3vw,38px); font-weight:900; color:var(--navy); margin-bottom:12px; }
+.cta-banner p { font-size:15px; color:rgba(11,37,69,.75); margin-bottom:28px; max-width:520px; margin-left:auto; margin-right:auto; }
+.cta-banner-btns { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
+.btn-navy { background:var(--navy); color:var(--white); font-weight:700; font-size:14px; padding:13px 28px; border-radius:8px; text-decoration:none; transition:background .18s; display:inline-block; }
+.btn-navy:hover { background:var(--navy-mid); }
+.btn-wa { background:var(--wa); color:var(--white); font-weight:700; font-size:14px; padding:13px 28px; border-radius:8px; text-decoration:none; transition:background .18s; display:inline-flex; align-items:center; gap:8px; }
+.btn-wa:hover { background:#1da851; }
+
+/* ── FOOTER ── */
+footer { background:#060F1C; color:rgba(255,255,255,.65); padding:56px 5% 28px; }
+.footer-grid { max-width:1100px; margin:0 auto; display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:44px; }
+.footer-brand p { font-size:13px; line-height:1.7; margin-top:14px; max-width:240px; }
+footer h5 { font-size:11px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--gold); margin-bottom:14px; }
+footer ul { list-style:none; }
+footer ul li { margin-bottom:9px; }
+footer ul a { color:rgba(255,255,255,.6); text-decoration:none; font-size:13px; transition:color .15s; }
+footer ul a:hover { color:var(--gold); }
+.footer-bottom { max-width:1100px; margin:0 auto; border-top:1px solid rgba(255,255,255,.08); padding-top:22px; display:flex; justify-content:space-between; align-items:center; font-size:12px; flex-wrap:wrap; gap:8px; }
+.footer-social { display:flex; gap:10px; }
+.soc-btn { width:34px; height:34px; background:rgba(255,255,255,.08); border-radius:8px; display:flex; align-items:center; justify-content:center; font-size:16px; text-decoration:none; transition:background .18s; }
+.soc-btn:hover { background:var(--gold); }
+
+/* ── WHATSAPP FLOAT ── */
+.wa-float {
+  position:fixed; bottom:28px; right:28px; z-index:999;
+  display:flex; flex-direction:column; align-items:flex-end; gap:10px;
+}
+.wa-bubble {
+  background:var(--wa); width:58px; height:58px; border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  box-shadow:0 4px 20px rgba(37,211,102,.45);
+  cursor:pointer; border:none;
+  animation:wa-pulse 2.5s infinite;
+  text-decoration:none;
+}
+.wa-bubble svg { width:28px; height:28px; fill:white; }
+@keyframes wa-pulse {
+  0%,100% { box-shadow:0 4px 20px rgba(37,211,102,.45); }
+  50% { box-shadow:0 4px 28px rgba(37,211,102,.75), 0 0 0 8px rgba(37,211,102,.12); }
+}
+.wa-tooltip {
+  background:var(--navy); color:var(--white); font-size:13px; font-weight:500;
+  padding:8px 14px; border-radius:8px; white-space:nowrap;
+  opacity:0; pointer-events:none; transform:translateY(4px);
+  transition:opacity .2s, transform .2s;
+}
+.wa-float:hover .wa-tooltip { opacity:1; transform:translateY(0); }
+
+/* ── LIGHTBOX ── */
+.lightbox { display:none; position:fixed; inset:0; background:rgba(0,0,0,.88); z-index:1000; align-items:center; justify-content:center; }
+.lightbox.open { display:flex; }
+.lightbox-inner { max-width:700px; width:90%; background:var(--navy); border-radius:16px; padding:32px; text-align:center; color:var(--white); }
+.lightbox-inner h3 { font-family:'Playfair Display',serif; font-size:22px; margin-bottom:12px; color:var(--white); }
+.lightbox-inner p { font-size:14px; color:rgba(255,255,255,.65); line-height:1.7; }
+.lightbox-close { position:absolute; top:20px; right:24px; background:none; border:none; color:var(--white); font-size:28px; cursor:pointer; }
+
+/* ════════ TABLET ════════ */
+@media (max-width:900px) {
+  .nav-links { display:none; }
+  .hamburger { display:flex; }
+  .hero { padding:64px 5% 60px; }
+  .hero-inner { grid-template-columns:1fr; gap:44px; }
+  .hero h1 { font-size:clamp(28px,5vw,42px); }
+  .hero-sub { max-width:100%; }
+  .stat-cards { grid-template-columns:repeat(4,1fr); gap:10px; }
+  .stat-card .num { font-size:24px; }
+  .section { padding:64px 5%; }
+  .divisions-grid { grid-template-columns:repeat(2,1fr); }
+  .why-grid { grid-template-columns:1fr; gap:40px; }
+  .gallery-grid { grid-template-columns:repeat(3,1fr); }
+  .gallery-item.tall { grid-row:span 1; }
+  .testimonials-grid { grid-template-columns:1fr 1fr; }
+  .fees-grid { grid-template-columns:1fr 1fr; }
+  .faq-grid { grid-template-columns:1fr; }
+  .news-grid { grid-template-columns:repeat(2,1fr); }
+  .admission-inner { grid-template-columns:1fr; gap:44px; }
+  .contact-grid { grid-template-columns:repeat(2,1fr); }
+  .footer-grid { grid-template-columns:1fr 1fr; gap:32px; }
+  .footer-brand p { max-width:100%; }
+  .trust-bar-inner { justify-content:flex-start; gap:16px; }
+}
+
+/* ════════ MOBILE ════════ */
+@media (max-width:600px) {
+  nav { padding:0 4%; height:60px; }
+  .nav-logo { width:36px; height:36px; font-size:14px; }
+  .nav-name { font-size:13px; }
+  .nav-name span { display:none; }
+  .mobile-menu { top:63px; }
+  .notice-bar { font-size:12px; padding:10px 4%; }
+  .hero { padding:48px 4% 52px; }
+  .hero-eyebrow { font-size:10px; }
+  .hero h1 { font-size:clamp(26px,7vw,36px); }
+  .hero-sub { font-size:14px; }
+  .hero-btns { flex-direction:column; }
+  .btn-primary,.btn-outline { text-align:center; padding:14px 24px; }
+  .stat-cards { grid-template-columns:1fr 1fr; gap:10px; }
+  .stat-card { padding:16px 10px; }
+  .stat-card .num { font-size:26px; }
+  .section { padding:52px 4%; }
+  .section-title { font-size:clamp(22px,6vw,30px); }
+  .divisions-grid { grid-template-columns:1fr; }
+  .gallery-grid { grid-template-columns:1fr 1fr; }
+  .gallery-item.wide { grid-column:span 1; }
+  .gallery-item.tall { grid-row:span 1; }
+  .testimonials-grid { grid-template-columns:1fr; }
+  .fees-grid { grid-template-columns:1fr; }
+  .news-grid { grid-template-columns:1fr; }
+  .admission-bg { padding:52px 4%; }
+  .enquiry-form { padding:24px 18px; }
+  .contact-grid { grid-template-columns:1fr; }
+  .footer-grid { grid-template-columns:1fr; gap:28px; }
+  .footer-bottom { flex-direction:column; text-align:center; }
+  .wa-float { bottom:18px; right:18px; }
+  .wa-bubble { width:52px; height:52px; }
+  .trust-bar-inner { flex-direction:column; align-items:flex-start; gap:12px; }
+  .cta-banner-btns { flex-direction:column; align-items:center; }
+}
+</style>
+</head>
+<body>
+
+<!-- WHATSAPP FLOAT -->
+<div class="wa-float">
+  <div class="wa-tooltip">Chat with us on WhatsApp</div>
+  <a class="wa-bubble" href="https://wa.me/+2348150753843?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20admission%20at%20Gifted%20Prime%20School." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" onclick="closeLightbox()">×</button>
+  <div class="lightbox-inner">
+    <div style="font-size:48px;margin-bottom:16px;">📸</div>
+    <h3>Replace with Your School Photo</h3>
+    <p>To add a real photo here, replace the gallery placeholder div with:<br><br>
+    <code style="background:rgba(255,255,255,.1);padding:8px 14px;border-radius:6px;font-size:13px;display:inline-block;margin-top:6px;">&lt;img src="your-photo.jpg" style="width:100%;height:100%;object-fit:cover;"&gt;</code>
+    </p>
+    <button onclick="closeLightbox()" style="margin-top:22px;background:var(--gold);color:var(--navy);border:none;padding:10px 24px;border-radius:8px;font-weight:700;cursor:pointer;font-size:14px;">Got it</button>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-brand">
+    <div class="nav-logo">GPS</div>
+    <div class="nav-name">Gifted Prime School <span>Lambata, Niger State</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#divisions">Divisions</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#fees">Fees</a></li>
+    <li><a href="#news">News</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#admission" class="nav-cta">Admission</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMenu()">About Us</a>
+  <a href="#divisions" onclick="closeMenu()">Our Divisions</a>
+  <a href="#gallery" onclick="closeMenu()">School Gallery</a>
+  <a href="#fees" onclick="closeMenu()">School Fees</a>
+  <a href="#news" onclick="closeMenu()">News & Events</a>
+  <a href="#contact" onclick="closeMenu()">Contact</a>
+  <a href="#admission" class="mob-cta" onclick="closeMenu()">Apply for Admission →</a>
+</div>
+
+<!-- NOTICE BAR -->
+<div class="notice-bar">
+  📢 &nbsp;2025/2026 Admission is Now Open — <a href="#admission">Apply Today →</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-eyebrow">✦ Established in Lambata, Niger State</div>
+      <h1>Where <em>Gifted Minds</em> Find Their Greatness</h1>
+      <p class="hero-sub">A premier nursery, primary, and secondary school in Lambata, Gurara LGA — raising confident, knowledgeable, and morally grounded leaders of tomorrow.</p>
+      <div class="hero-btns">
+        <a href="#admission" class="btn-primary">Apply for Admission</a>
+        <a href="#divisions" class="btn-outline">Explore Divisions</a>
+      </div>
+    </div>
+    <div>
+      <div class="stat-cards">
+        <div class="stat-card"><div class="num">500+</div><div class="label">Students</div></div>
+        <div class="stat-card"><div class="num">40+</div><div class="label">Staff</div></div>
+        <div class="stat-card"><div class="num">3</div><div class="label">Divisions</div></div>
+        <div class="stat-card"><div class="num">15+</div><div class="label">Years</div></div>
+      </div>
+      <div class="hero-badge">
+        <div class="icon">🏆</div>
+        <div class="badge-text">
+          <p>Niger State Ministry of Education</p>
+          <strong>Certified & Accredited School</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-bar-inner">
+    <div class="trust-item"><span class="ti">✅</span> Ministry of Education Accredited</div>
+    <div class="trust-item"><span class="ti">📋</span> WAEC & NECO Registered Centre</div>
+    <div class="trust-item"><span class="ti">🏫</span> Nursery · Primary · Secondary</div>
+    <div class="trust-item"><span class="ti">📍</span> Lambata, Gurara LGA, Niger State</div>
+    <div class="trust-item"><span class="ti">⭐</span> 4.9 / 5 Parent Rating</div>
+  </div>
+</div>
+
+<!-- DIVISIONS -->
+<section class="section divisions-bg" id="divisions">
+  <div class="section-inner">
+    <div class="divisions-header">
+      <div>
+        <p class="section-label">Our Divisions</p>
+        <h2 class="section-title">Education at Every Stage</h2>
+        <p class="section-sub">From first words to WAEC success, GPS supports every child through every chapter of their academic journey.</p>
+      </div>
+    </div>
+    <div class="divisions-grid">
+      <div class="division-card div-nursery">
+        <div class="division-banner"><div class="div-icon">🌱</div></div>
+        <div class="division-body">
+          <h3>Nursery School</h3><span class="age-tag">Ages 2 – 5</span>
+          <p>A warm, nurturing environment where little learners build foundational skills through play, creativity, and guided exploration.</p>
+          <ul class="div-features">
+            <li>Play-based learning curriculum</li><li>Phonics and early numeracy</li>
+            <li>Social and emotional development</li><li>Safe, stimulating classrooms</li>
+          </ul>
+        </div>
+      </div>
+      <div class="division-card div-primary">
+        <div class="division-banner"><div class="div-icon">📚</div></div>
+        <div class="division-body">
+          <h3>Primary School</h3><span class="age-tag">Ages 6 – 11</span>
+          <p>Building strong academic foundations aligned with the Nigerian national curriculum, with emphasis on critical thinking and character.</p>
+          <ul class="div-features">
+            <li>National curriculum (NTI-aligned)</li><li>Mathematics, English & Sciences</li>
+            <li>Civic and moral education</li><li>Sports and creative arts</li>
+          </ul>
+        </div>
+      </div>
+      <div class="division-card div-secondary">
+        <div class="division-banner"><div class="div-icon">🎓</div></div>
+        <div class="division-body">
+          <h3>Secondary School</h3><span class="age-tag">Ages 12 – 18</span>
+          <p>Preparing students for WAEC, NECO, and university entrance with dedicated teachers, STEM labs, and leadership programmes.</p>
+          <ul class="div-features">
+            <li>WAEC & NECO preparation</li><li>Science, Arts & Commercial tracks</li>
+            <li>ICT and digital literacy</li><li>Student leadership council</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY GPS -->
+<section class="section" id="about">
+  <div class="section-inner">
+    <p class="section-label">Why Gifted Prime</p>
+    <h2 class="section-title">More Than a School —<br>A Community of Excellence</h2>
+    <div class="why-grid">
+      <div class="why-list">
+        <div class="why-item"><div class="why-icon">👩‍🏫</div><div><h4>Qualified, Dedicated Educators</h4><p>Our teachers hold NCE, B.Ed, and postgraduate qualifications with regular professional development training.</p></div></div>
+        <div class="why-item"><div class="why-icon">🔬</div><div><h4>Equipped Learning Facilities</h4><p>Science laboratory, computer room, well-stocked library, and sports facilities for every aspect of a child's growth.</p></div></div>
+        <div class="why-item"><div class="why-icon">🤝</div><div><h4>Strong Parent Partnership</h4><p>Transparent communication through termly reports, open days, and an active Parent-Teacher Association.</p></div></div>
+        <div class="why-item"><div class="why-icon">🌍</div><div><h4>Values-Centred Upbringing</h4><p>Discipline, integrity, and respect woven into our school culture — producing well-rounded citizens, not just exam passers.</p></div></div>
+      </div>
+      <div class="why-visual">
+        <h3>Our <span>Academic</span> Performance</h3>
+        <div class="progress-item"><div class="prog-label"><span>WAEC First-Attempt Pass Rate</span><span>94%</span></div><div class="progress-bar"><div class="progress-fill" style="width:94%"></div></div></div>
+        <div class="progress-item"><div class="prog-label"><span>University Entrance Success</span><span>88%</span></div><div class="progress-bar"><div class="progress-fill" style="width:88%"></div></div></div>
+        <div class="progress-item"><div class="prog-label"><span>Primary Completion Rate</span><span>99%</span></div><div class="progress-bar"><div class="progress-fill" style="width:99%"></div></div></div>
+        <div class="progress-item"><div class="prog-label"><span>Parent Satisfaction Score</span><span>97%</span></div><div class="progress-bar"><div class="progress-fill" style="width:97%"></div></div></div>
+        <div style="margin-top:24px;padding-top:18px;border-top:1px solid rgba(255,255,255,.1);"><p style="font-size:12px;color:rgba(255,255,255,.45);line-height:1.6;">Based on 2024/2025 academic session data.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section gallery-bg" id="gallery">
+  <div class="section-inner">
+    <div class="gallery-header">
+      <div>
+        <p class="section-label">School Gallery</p>
+        <h2 class="section-title">Life at Gifted Prime School</h2>
+        <p class="section-sub">A glimpse into our classrooms, playgrounds, events, and the moments that make GPS special.</p>
+      </div>
+      <div class="gallery-filters">
+        <button class="gf-btn active" onclick="filterGallery('all',this)">All</button>
+        <button class="gf-btn" onclick="filterGallery('classroom',this)">Classrooms</button>
+        <button class="gf-btn" onclick="filterGallery('sports',this)">Sports</button>
+        <button class="gf-btn" onclick="filterGallery('events',this)">Events</button>
+        <button class="gf-btn" onclick="filterGallery('campus',this)">Campus</button>
+      </div>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid">
+      <!-- Row 1 -->
+      <div class="gallery-item tall" data-cat="classroom" onclick="openLightbox()">
+        <div class="gallery-placeholder">
+          <div class="ph-icon">🏫</div>
+          <div class="ph-label">Primary School Classroom<br>Students learning</div>
+          <div class="ph-replace">📷 Replace with photo</div>
+        </div>
+      </div>
+      <div class="gallery-item" data-cat="sports" onclick="openLightbox()">
+        <div class="gallery-placeholder">
+          <div class="ph-icon">⚽</div>
+          <div class="ph-label">Sports Day<br>Football match</div>
+          <div class="ph-replace">📷 Replace with photo</div>
+        </div>
+      </div>
+      <div class="gallery-item" data-cat="events" onclick="openLightbox()">
+        <div class="gallery-placeholder">
+          <div class="ph-icon">🏆</div>
+          <div class="ph-label">Prize Giving<br>Ceremony</div>
+          <div class="ph-replace">📷 Replace with photo</div>
+        </div>
+      </div>
+      <div class="gallery-item" data-cat="campus" onclick="openLightbox()">
+        <div class="gallery-placeholder">
+          <div class="ph-icon">🌳</div>
+          <div class="ph-label">School Compound<br>Front entrance</div>
+          <div class="ph-replace">📷 Replace with photo</div>
+        </div>
+      </div>
+
+      <!-- Row 2 -->
+      <div class="gallery-item wide" data-cat="events" onclick="openLightbox()">
+        <div class="gallery-placeholder">
+          <div class="ph-icon">🎉</div>
+          <div class="ph-label">Annual Cultural Day — Students in traditional attire from across Niger State</div>
+          <div class="ph-replace">📷 Replace with photo</div>
+        </div>
+      </div>
+      <div class="gallery-item" data-cat="classroom" onclick="openLightbox()">
+        <div class="gallery-placeholder">
+          <div class="ph-icon">🔬</div>
+          <div class="ph-label">Science Lab<br>Practical session</div>
+          <div class="ph-replace">📷 Replace with photo</div>
+        </div>
+      </div>
+      <div class="gallery-item" data-cat="campus" onclick="openLightbox()">
+        <div class="gallery-placeholder">
+          <div class="ph-icon">📚</div>
+          <div class="ph-label">School Library<br>Reading room</div>
+          <div class="ph-replace">📷 Replace with photo</div>
+        </div>
+      </div>
+
+      <!-- Row 3 -->
+      <div class="gallery-item" data-cat="classroom" onclick="openLightbox()">
+        <div class="gallery-placeholder">
+          <div class="ph-icon">🖥️</div>
+          <div class="ph-label">Computer Lab<br>ICT lesson</div>
+          <div class="ph-replace">📷 Replace with photo</div>
+        </div>
+      </div>
+      <div class="gallery-item" data-cat="sports" onclick="openLightbox()">
+        <div class="gallery-placeholder">
+          <div class="ph-icon">🏃</div>
+          <div class="ph-label">Athletics Day<br>Track events</div>
+          <div class="ph-replace">📷 Replace with photo</div>
+        </div>
+      </div>
+      <div class="gallery-item" data-cat="classroom" onclick="openLightbox()">
+        <div class="gallery-placeholder">
+          <div class="ph-icon">🌱</div>
+          <div class="ph-label">Nursery Section<br>Play & learn</div>
+          <div class="ph-replace">📷 Replace with photo</div>
+        </div>
+      </div>
+      <div class="gallery-item" data-cat="events" onclick="openLightbox()">
+        <div class="gallery-placeholder">
+          <div class="ph-icon">🎓</div>
+          <div class="ph-label">Graduation Day<br>SS3 leavers</div>
+          <div class="ph-replace">📷 Replace with photo</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-cta">
+      <p>More photos available on our WhatsApp and social media pages</p>
+      <a href="https://wa.me/+2348150753843" target="_blank" class="btn-outline" style="border-color:rgba(255,255,255,.4);">📱 View More on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section testimonials-bg" id="testimonials">
+  <div class="section-inner">
+    <p class="section-label">Parent Testimonials</p>
+    <h2 class="section-title">What Parents Say About GPS</h2>
+    <p class="section-sub">Don't just take our word for it — hear from families who have trusted Gifted Prime School with their children.</p>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="test-stars">★★★★★</div>
+        <p class="test-text">Since my son enrolled in the primary section, his reading and arithmetic have improved beyond what I expected. The teachers are attentive and always keep parents informed. I recommend GPS to every parent in Lambata.</p>
+        <div class="test-author">
+          <div class="test-avatar av-blue">AM</div>
+          <div class="test-author-info">
+            <strong>Alhaji Musa</strong>
+            <span>Parent — Primary 4 Student</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="test-stars">★★★★★</div>
+        <p class="test-text">My daughter sat WAEC at Gifted Prime School and passed 8 subjects including Mathematics and English at credit level. The teachers prepared them very well. We are proud of this school.</p>
+        <div class="test-author">
+          <div class="test-avatar av-green">FI</div>
+          <div class="test-author-info">
+            <strong>Fatima Ibrahim</strong>
+            <span>Parent — SS3 Graduate</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="test-stars">★★★★★</div>
+        <p class="test-text">The nursery section is excellent. My twin boys started here at age 3 and within one term they could write their names and count to 100. The environment is safe and the teachers are patient and caring.</p>
+        <div class="test-author">
+          <div class="test-avatar av-gold">NU</div>
+          <div class="test-author-info">
+            <strong>Ngozi Uche</strong>
+            <span>Parent — Nursery 2 Twins</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEES TEASER -->
+<section class="section fees-bg" id="fees">
+  <div class="section-inner">
+    <p class="section-label">School Fees</p>
+    <h2 class="section-title">Affordable, Quality Education</h2>
+    <p class="section-sub">We believe every gifted child deserves excellent schooling. Our fees are competitive and transparent — no hidden charges.</p>
+    <div class="fees-grid">
+      <div class="fee-card">
+        <div class="fee-icon">🌱</div>
+        <h3>Nursery</h3>
+        <p class="age">Ages 2 – 5</p>
+        <div class="fee-price"><sup>₦</sup>35,000<span class="per"> / term</span></div>
+        <hr class="fee-divider">
+        <ul class="fee-features">
+          <li><span>✓</span> All learning materials included</li>
+          <li><span>✓</span> School uniform (1 set)</li>
+          <li><span>✓</span> End-of-term report</li>
+          <li><span>✓</span> Feeding (optional add-on)</li>
+        </ul>
+        <a href="#admission" class="btn-primary" style="display:block;text-align:center;">Enrol Now</a>
+      </div>
+      <div class="fee-card featured">
+        <div class="fee-badge">Most Popular</div>
+        <div class="fee-icon">📚</div>
+        <h3>Primary</h3>
+        <p class="age">Ages 6 – 11</p>
+        <div class="fee-price"><sup>₦</sup>45,000<span class="per"> / term</span></div>
+        <hr class="fee-divider">
+        <ul class="fee-features">
+          <li><span>✓</span> Textbooks & exercise books</li>
+          <li><span>✓</span> School uniform (2 sets)</li>
+          <li><span>✓</span> Mid-term & end-of-term tests</li>
+          <li><span>✓</span> Sports & cultural activities</li>
+          <li><span>✓</span> Computer lab access</li>
+        </ul>
+        <a href="#admission" class="btn-primary" style="display:block;text-align:center;">Enrol Now</a>
+      </div>
+      <div class="fee-card">
+        <div class="fee-icon">🎓</div>
+        <h3>Secondary</h3>
+        <p class="age">Ages 12 – 18</p>
+        <div class="fee-price"><sup>₦</sup>65,000<span class="per"> / term</span></div>
+        <hr class="fee-divider">
+        <ul class="fee-features">
+          <li><span>✓</span> All subject textbooks</li>
+          <li><span>✓</span> Science lab practicals</li>
+          <li><span>✓</span> WAEC / NECO registration</li>
+          <li><span>✓</span> ICT & digital skills</li>
+          <li><span>✓</span> Career & study guidance</li>
+        </ul>
+        <a href="#admission" class="btn-primary" style="display:block;text-align:center;">Enrol Now</a>
+      </div>
+    </div>
+    <p class="fee-note">* Fees shown are for the 2025/2026 session. A ₦5,000 non-refundable registration fee applies for new students.<br>Payment plans available — speak to our admissions team. Contact us on WhatsApp for the full fee breakdown.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" style="background:var(--white);" id="faq">
+  <div class="section-inner">
+    <p class="section-label">FAQs</p>
+    <h2 class="section-title">Questions Parents Ask</h2>
+    <p class="section-sub">Everything you need to know before enrolling your child at Gifted Prime School.</p>
+    <div class="faq-grid">
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What documents do I need for admission? <span class="arr">▾</span></button><div class="faq-a">You will need your child's birth certificate, immunisation card, last school report (for transfers), two passport photographs, and the parent/guardian's ID card. Our admissions team will guide you through the full process.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Do you offer inter-house sports and extra-curricular activities? <span class="arr">▾</span></button><div class="faq-a">Yes. GPS runs an annual inter-house sports competition, cultural day, debate club, quiz competitions, and a student leadership council. We believe in developing the whole child, not only academics.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Is there school feeding available? <span class="arr">▾</span></button><div class="faq-a">We offer an optional school feeding programme for nursery and primary students. Hot, nutritious meals are prepared on-site daily. Parents who prefer to pack their child's lunch are also welcome to do so.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What is the school's policy on discipline? <span class="arr">▾</span></button><div class="faq-a">We operate a firm but fair discipline code. Corporal punishment is not used. We focus on positive reinforcement, restorative conversations, and parental involvement when needed. Our goal is character development, not punishment.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Can my child join mid-session? <span class="arr">▾</span></button><div class="faq-a">Yes, we accept mid-session transfers subject to class availability. The student will complete a short placement assessment so we can support them at the right academic level from day one.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">How can I track my child's academic progress? <span class="arr">▾</span></button><div class="faq-a">Every student receives a mid-term report and end-of-term comprehensive report card. We also hold a parent-teacher meeting each term and maintain an open-door policy for parents to meet with teachers.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWS -->
+<section class="section news-bg" id="news">
+  <div class="section-inner">
+    <div class="news-header">
+      <div>
+        <p class="section-label">News & Events</p>
+        <h2 class="section-title">What's Happening at GPS</h2>
+      </div>
+      <a href="#" style="color:var(--navy);font-weight:600;font-size:14px;text-decoration:none;white-space:nowrap;">View All →</a>
+    </div>
+    <div class="news-grid">
+      <div class="news-card"><div class="news-img">🏅</div><div class="news-body"><p class="news-cat">Achievement</p><h4>GPS Students Sweep Inter-School Science Quiz Championship</h4><p>Our secondary students clinched 1st place at the Gurara LGA competition, beating 12 other schools.</p><p class="news-date">📅 April 5, 2026</p></div></div>
+      <div class="news-card"><div class="news-img">📝</div><div class="news-body"><p class="news-cat">Academics</p><h4>2025/2026 WAEC Mock Timetable Released for SS3 Students</h4><p>Parents are encouraged to ensure readiness. Timetable available from the school office.</p><p class="news-date">📅 May 28, 2026</p></div></div>
+      <div class="news-card"><div class="news-img">🌳</div><div class="news-body"><p class="news-cat">School Life</p><h4>Annual Cultural Day & Prize-Giving Ceremony Set for July</h4><p>Parents and well-wishers are invited to celebrate excellence at our end-of-term ceremony.</p><p class="news-date">📅 July 14, 2026</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ADMISSION -->
+<section class="section admission-bg" id="admission">
+  <div class="admission-inner">
+    <div>
+      <p class="section-label">Admissions</p>
+      <h2 class="section-title">Join the Gifted Prime Family</h2>
+      <p class="section-sub">We welcome applications for all three divisions. Our process is straightforward and your child can start quickly.</p>
+      <div class="steps-list">
+        <div class="step"><div class="step-num">1</div><div class="step-body"><h4>Submit Enquiry Form</h4><p>Fill in the form or WhatsApp us. Our team contacts you within 24 hours.</p></div></div>
+        <div class="step"><div class="step-num">2</div><div class="step-body"><h4>School Visit & Assessment</h4><p>Tour the school and your child completes a short placement assessment.</p></div></div>
+        <div class="step"><div class="step-num">3</div><div class="step-body"><h4>Offer & Registration</h4><p>Receive your admission offer, pay fees, and collect the school pack.</p></div></div>
+        <div class="step"><div class="step-num">4</div><div class="step-body"><h4>Welcome to GPS!</h4><p>Your child joins orientation and begins their Gifted Prime journey.</p></div></div>
+      </div>
+    </div>
+    <div class="enquiry-form">
+      <h3>Admission Enquiry</h3>
+      <div class="form-group"><label>Parent / Guardian Name</label><input type="text" placeholder="e.g. Musa Ibrahim"></div>
+      <div class="form-group"><label>Phone Number</label><input type="tel" placeholder="+234 800 000 0000"></div>
+      <div class="form-group"><label>Child's Name</label><input type="text" placeholder="Full name of the child"></div>
+      <div class="form-group"><label>Division of Interest</label><select><option value="">Select a division…</option><option>Nursery School (Ages 2–5)</option><option>Primary School (Ages 6–11)</option><option>Secondary School (Ages 12–18)</option></select></div>
+      <div class="form-group"><label>Message (optional)</label><textarea placeholder="Any questions for the admissions team…"></textarea></div>
+      <button class="form-submit" onclick="alert('Thank you! Your enquiry has been submitted. We will contact you within 24 hours.')">Submit Enquiry →</button>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <div class="section-inner">
+    <p class="section-label">Find Us</p>
+    <h2 class="section-title">Contact & Location</h2>
+    <p class="section-sub">Located in the heart of Lambata town. We welcome visitors during school hours, Monday to Friday.</p>
+    <div class="contact-grid">
+      <div class="contact-card"><div class="contact-icon">📍</div><h4>Our Address</h4><p>Gifted Prime School<br>Kosa-kosa, Lambata, Gurara Local Govt. Area<br>Niger State, Nigeria</p></div>
+      <div class="contact-card"><div class="contact-icon">📞</div><h4>Phone & WhatsApp</h4><p>Call or WhatsApp us for enquiries</p><a href="tel:+2348150753843">08150753843</a><a href="tel:+2348036010355">08036010355</a></div>
+      <div class="contact-card"><div class="contact-icon">✉️</div><h4>Email & School Hours</h4><p>info@giftedprimeschool.edu.ng</p><p style="margin-top:8px;">Mon – Fri: 7:30 am – 3:30 pm</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<div class="cta-banner">
+  <h2>Ready to Enrol Your Child?</h2>
+  <p>Spaces for the 2025/2026 session are filling up fast. Take the first step today — it only takes 2 minutes.</p>
+  <div class="cta-banner-btns">
+    <a href="#admission" class="btn-navy">Apply for Admission</a>
+    <a href="https://wa.me/+2348150753843?text=Hello%2C%20I%20want%20to%20enrol%20my%20child%20at%20Gifted%20Prime%20School." target="_blank" class="btn-wa">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      WhatsApp Us Now
+    </a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div style="display:flex;align-items:center;gap:10px">
+        <div style="width:36px;height:36px;background:var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:900;font-size:14px;color:#0B2545;flex-shrink:0;">GPS</div>
+        <span style="font-family:'Playfair Display',serif;font-size:15px;font-weight:700;color:white;">Gifted Prime School</span>
+      </div>
+      <p>Raising gifted minds and purposeful leaders in Lambata, Niger State. Nursery · Primary · Secondary.</p>
+      <div class="footer-social" style="margin-top:16px;">
+        <a class="soc-btn" href="https://wa.me/+2348150753843" target="_blank" title="WhatsApp">📱</a>
+        <a class="soc-btn" href="https://web.facebook.com/giftedprimeschools/?_rdc=1&_rdr#" title="Facebook">📘</a>
+        <a class="soc-btn" href="#" title="Instagram">📸</a>
+      </div>
+    </div>
+    <div>
+      <h5>Quick Links</h5>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#divisions">Our Divisions</a></li>
+        <li><a href="#gallery">School Gallery</a></li>
+        <li><a href="#fees">School Fees</a></li>
+        <li><a href="#news">News & Events</a></li>
+        <li><a href="#admission">Admissions</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Divisions</h5>
+      <ul>
+        <li><a href="#divisions">Nursery School</a></li>
+        <li><a href="#divisions">Primary School</a></li>
+        <li><a href="#divisions">Secondary School</a></li>
+      </ul>
+      <h5 style="margin-top:20px;">Support</h5>
+      <ul>
+        <li><a href="#faq">FAQs</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Contact</h5>
+      <ul>
+        <li><a href="#">Lambata, Niger State</a></li>
+        <li><a href="#">Gurara LGA</a></li>
+        <li><a href="tel:+2348150753843">08150753843</a></li>
+        <li><a href="mailto:info@giftedprimeschool.edu.ng">info@giftedprimeschool.edu.ng</a></li>
+        <li><a href="#">Mon – Fri: 7:30am – 3:30pm</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Gifted Prime School. All rights reserved.</span>
+     <span>Developed By J.Suleman At The BraamaTech.</span>
+    <span>Lambata, Gurara LGA, Niger State, Nigeria</span>
+  </div>
+</footer>
+
+<script>
+  /* ── NAV ── */
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  hamburger.addEventListener('click', () => {
+    const open = mobileMenu.classList.toggle('open');
+    hamburger.classList.toggle('open', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  });
+  function closeMenu() {
+    mobileMenu.classList.remove('open');
+    hamburger.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  window.addEventListener('resize', () => { if (window.innerWidth > 900) closeMenu(); });
+
+  /* ── GALLERY FILTER ── */
+  function filterGallery(cat, btn) {
+    document.querySelectorAll('.gf-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('.gallery-item').forEach(item => {
+      if (cat === 'all' || item.dataset.cat === cat) {
+        item.style.display = '';
+      } else {
+        item.style.display = 'none';
+      }
+    });
+  }
+
+  /* ── LIGHTBOX ── */
+  function openLightbox() {
+    document.getElementById('lightbox').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLightbox() {
+    document.getElementById('lightbox').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  document.getElementById('lightbox').addEventListener('click', function(e) {
+    if (e.target === this) closeLightbox();
+  });
+
+  /* ── FAQ ── */
+  function toggleFaq(btn) {
+    const answer = btn.nextElementSibling;
+    const isOpen = answer.classList.contains('open');
+    document.querySelectorAll('.faq-a').forEach(a => a.classList.remove('open'));
+    document.querySelectorAll('.faq-q').forEach(q => q.classList.remove('open'));
+    if (!isOpen) { answer.classList.add('open'); btn.classList.add('open'); }
+  }
+</script>
+</body>
+</html>
